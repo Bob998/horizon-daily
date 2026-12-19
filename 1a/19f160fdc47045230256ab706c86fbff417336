@@ -1,0 +1,15 @@
+docs/_posts/2026-12-19-summary-zh.md
+  h_f973ca68e14391 1-160
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1a19f160fdc47045230256ab706c86fbff417336",
+  "prompts": {},
+  "logical_commit_id": "1a19f160fdc47045230256ab706c86fbff417336",
+  "humans": {
+    "h_f973ca68e14391": {
+      "author": "ganjunbao <ganjunbao@bigo.sg>"
+    }
+  }
+}
